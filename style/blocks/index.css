@@ -1,0 +1,3 @@
+@layer section-hero;
+
+@import "./section-hero.css" layer(section-hero);

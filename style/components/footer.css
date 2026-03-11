@@ -1,0 +1,15 @@
+.footer {
+  --_padding-footer: var(--space-15);
+
+  padding: var(--_padding-footer) 0;
+  background-color: var(--primary);
+  font-family: var(--second-family);
+
+  @media (width <= 1440px) {
+    --_padding-footer: var(--space-20);
+  }
+
+  @media (width <= 767px) {
+    --_padding-footer: var(--space-40);
+  }
+}

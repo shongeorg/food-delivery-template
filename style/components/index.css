@@ -1,0 +1,7 @@
+@layer header, footer, container, nav, section;
+
+@import "./header.css" layer(header);
+@import "./footer.css" layer(footer);
+@import "./container.css" layer(container);
+@import "./nav.css" layer(nav);
+@import "./section.css" layer(section);

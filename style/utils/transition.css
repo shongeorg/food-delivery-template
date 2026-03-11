@@ -1,0 +1,61 @@
+@view-transition {
+  navigation: auto;
+}
+
+:root {
+  --transition-speed: 400ms;
+  --transition-easing: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+::view-transition-old(root) {
+  animation:
+    var(--transition-speed) var(--transition-easing) both fade-out,
+    var(--transition-speed) var(--transition-easing) both blur-out;
+}
+
+::view-transition-new(root) {
+  animation:
+    var(--transition-speed) var(--transition-easing) both fade-in,
+    var(--transition-speed) var(--transition-easing) both blur-in;
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes blur-out {
+  from {
+    filter: blur(0);
+  }
+  to {
+    filter: blur(20px);
+  }
+}
+
+@keyframes blur-in {
+  from {
+    filter: blur(20px);
+  }
+  to {
+    filter: blur(0);
+  }
+}
+
+html {
+  background-color: var(--body-bg);
+  color: var(--body-color);
+}
+
+body {
+  transition:
+    background-color var(--transition-speed) var(--transition-easing),
+    color var(--transition-speed) var(--transition-easing);
+}

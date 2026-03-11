@@ -1,0 +1,7 @@
+@layer reset, vars, theme, media, transition;
+
+@import "./reset.css" layer(reset);
+@import "./vars.css" layer(vars);
+@import "./theme.css" layer(theme);
+@import "./media.css" layer(media);
+@import "./transition.css" layer(transition);

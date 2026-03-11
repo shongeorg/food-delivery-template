@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>site template: Home</title>
+    <link rel="stylesheet" href="/style/index.css" />
+    <script>
+      (function () {
+        const saved = localStorage.getItem("theme");
+        const system = window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+        document.documentElement.setAttribute("data-theme", saved || system);
+      })();
+    </script>
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link">
+              <img src="/images/logo.jpg" alt="logo image" class="nav-logo" />
+            </a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--desktop">
+          <li class="nav-item">
+            <a href="/" class="nav-link"> home </a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link"> about </a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--desktop">
+          <li class="nav-item nav-item--active">
+            <a href="/login" class="nav-link"> login </a>
+          </li>
+          <li class="nav-item btn-open">
+            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--burger">
+          <li class="nav-item btn-open">
+            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link btn--burger">🎂</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--burger burger-menu">
+          <li class="nav-item">
+            <a href="/" class="nav-link"> home </a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link"> about </a>
+          </li>
+          <li class="nav-item nav-item--active">
+            <a href="/login" class="nav-link"> login </a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link btn--burger">🎂</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Login Page</h1>
+    </main>
+    <footer class="footer">
+      <nav class="nav container">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link"> home </a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link"> about </a>
+          </li>
+        </ul>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#" class="nav-link"> c 2026 </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+    <script type="module" src="/index.js"></script>
+  </body>
+</html>

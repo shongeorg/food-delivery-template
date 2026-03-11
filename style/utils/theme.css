@@ -1,0 +1,39 @@
+[data-theme="dark"] {
+  --primary: #3a3f44;
+  --secondary: #7a8288;
+  --success: #62c462;
+  --info: #5bc0de;
+  --warning: #f89406;
+  --danger: #ee5f5b;
+  --light: #7a8288;
+  --dark: #272b30;
+  --white: #ffffff;
+  --gray: #7a8288;
+  --gray-dark: #3a3f44;
+  --body-bg: #272b30;
+  --body-color: #c8c8c8;
+  --link-color: #ffffff;
+  --navbar-bg: #3a3f44;
+  --navbar-color: #c8c8c8;
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --primary: #3a3f44;
+    --secondary: #7a8288;
+    --success: #62c462;
+    --info: #5bc0de;
+    --warning: #f89406;
+    --danger: #ee5f5b;
+    --light: #7a8288;
+    --dark: #272b30;
+    --white: #ffffff;
+    --gray: #7a8288;
+    --gray-dark: #3a3f44;
+    --body-bg: #272b30;
+    --body-color: #c8c8c8;
+    --link-color: #ffffff;
+    --navbar-bg: #3a3f44;
+    --navbar-color: #c8c8c8;
+  }
+} */

@@ -1,0 +1,25 @@
+:root {
+  --desktop-breakpoint: 120rem;
+  --tablet-breakpoint: 90rem;
+  --mobile-breakpoint: 47.9375rem;
+  --container-width: 100rem;
+  --container-padding-x: 0.9375rem;
+}
+
+@media (max-width: 120rem) {
+  :root {
+    --container-width: 100rem;
+  }
+}
+
+@media (max-width: 90rem) {
+  :root {
+    --container-width: 80rem;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  :root {
+    --container-width: 46.25rem;
+  }
+}

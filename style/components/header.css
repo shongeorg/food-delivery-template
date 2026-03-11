@@ -1,0 +1,33 @@
+.header {
+  --_padding-header: var(--space-15);
+  --_animationStartsAfter: var(--space-50);
+  --_animationDistance: var(--space-50);
+
+  padding: var(--_padding-header) 0;
+  background-color: var(--primary);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  animation: stickyNav linear forwards;
+  animation-timeline: view();
+  animation-range-start: calc(100vh + var(--_animationStartsAfter));
+  animation-range-end: calc(
+    100vh + var(--_animationStartsAfter) + var(--_animationDistance)
+  );
+
+  @media (width <= 90rem) {
+    --_padding-header: var(--space-20);
+  }
+
+  @media (width <= 47.9375rem) {
+    --_padding-header: var(--space-40);
+  }
+}
+
+@keyframes stickyNav {
+  100% {
+    box-shadow: 0 0 0.75rem hsla(280, 2%, 39%, 0.9);
+    --_padding-header: var(--space-15);
+  }
+}
