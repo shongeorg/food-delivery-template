@@ -1,0 +1,92 @@
+.section-features {
+  --_padding-features: var(--space-50) 0;
+  --_gap-features: var(--space-24);
+  --_bg-card: light-dark(var(--card-bg), var(--dark));
+  --_border-card: light-dark(var(--border-light), var(--gray-dark));
+  --_shadow-card: light-dark(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.5));
+  --_color-title: light-dark(var(--text-primary), var(--white));
+  --_color-text: light-dark(var(--text-secondary), var(--gray));
+
+  @media (width <= 90rem) {
+    --_padding-features: var(--space-40) 0;
+    --_gap-features: var(--space-20);
+  }
+
+  @media (width <= 47.9375rem) {
+    --_padding-features: var(--space-32) 0;
+    --_gap-features: var(--space-16);
+  }
+
+  padding-block: var(--_padding-features);
+}
+
+.section-features .features-grid {
+  --_columns: 1fr;
+  --_gap: var(--_gap-features);
+
+  @media (width >= 48rem) {
+    --_columns: repeat(3, 1fr);
+    --_gap: var(--space-30);
+  }
+
+  display: grid;
+  grid-template-columns: var(--_columns);
+  gap: var(--_gap);
+}
+
+.section-features .features-grid .feature-card {
+  --_padding-card: var(--space-24);
+  --_radius-card: var(--space-16);
+  --_font-size-title: var(--space-20);
+  --_font-size-text: var(--space-16);
+
+  @media (width <= 47.9375rem) {
+    --_padding-card: var(--space-20);
+    --_font-size-title: var(--space-18);
+    --_font-size-text: var(--space-14);
+  }
+
+  background-color: var(--_bg-card);
+  padding: var(--_padding-card);
+  border-radius: var(--_radius-card);
+  box-shadow: 0 var(--space-8) var(--space-24) var(--_shadow-card);
+  border: 1px solid var(--_border-card);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  @media (prefers-reduced-motion: no-preference) {
+    animation: fade-in-up linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 30%;
+  }
+}
+
+.section-features .features-grid .feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 var(--space-16) var(--space-32) var(--_shadow-card);
+}
+
+.section-features .features-grid .feature-card h3 {
+  color: var(--_color-title);
+  margin: 0 0 var(--space-12);
+  font-size: var(--_font-size-title);
+  font-weight: 700;
+}
+
+.section-features .features-grid .feature-card p {
+  color: var(--_color-text);
+  font-size: var(--_font-size-text);
+  line-height: 1.6;
+  margin: 0;
+  text-wrap: pretty;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--space-40));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

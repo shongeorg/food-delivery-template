@@ -1,3 +1,11 @@
-@layer section-hero;
+@layer section-hero, section-catalog, section-menu, section-cart, responsive-images;
 
+@import "./section-title.css" layer(section-hero);
 @import "./section-hero.css" layer(section-hero);
+@import "./section-features.css" layer(section-hero);
+@import "./section-slider.css" layer(section-hero);
+@import "./section-cta.css" layer(section-hero);
+@import "./section-catalog.css" layer(section-catalog);
+@import "./section-menu.css" layer(section-menu);
+@import "./section-cart.css" layer(section-cart);
+@import "./responsive-images.css" layer(responsive-images);

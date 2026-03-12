@@ -1,3 +1,40 @@
-.section {
-  min-height: 100svh;
+@layer section {
+  .section {
+    --_padding-section: var(--space-40) 0;
+
+    @media (width <= 90rem) {
+      --_padding-section: var(--space-32) 0;
+    }
+
+    @media (width <= 47.9375rem) {
+      --_padding-section: var(--space-24) 0;
+    }
+
+    padding-block: var(--_padding-section);
+  }
+
+  .section-title {
+    --_font-size-title: var(--space-32);
+    --_font-weight-title: 800;
+    --_color-title: light-dark(var(--text-primary), var(--white));
+    --_margin-bottom: var(--space-32);
+    --_text-align: center;
+
+    @media (width <= 90rem) {
+      --_font-size-title: var(--space-28);
+      --_margin-bottom: var(--space-28);
+    }
+
+    @media (width <= 47.9375rem) {
+      --_font-size-title: var(--space-24);
+      --_margin-bottom: var(--space-24);
+    }
+
+    font-size: var(--_font-size-title);
+    font-weight: var(--_font-weight-title);
+    color: var(--_color-title);
+    text-align: var(--_text-align);
+    margin: 0 0 var(--_margin-bottom);
+    text-wrap: balance;
+  }
 }

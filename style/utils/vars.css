@@ -83,20 +83,104 @@
   --space-120: 7.5rem;
   --space-100: 6.25rem;
 
-  --primary: #008cba;
-  --secondary: #eeeeee;
+  /* Restaurant Brand Colors */
+  --primary: #ff6b35;
+  --primary-light: #ff8c5a;
+  --primary-dark: #e55a2b;
+  --secondary: #ffd93d;
+  --secondary-light: #ffe56b;
+  --secondary-dark: #e6c200;
+  --accent: #6bcb77;
+  --accent-light: #8ed996;
+  --accent-dark: #4caf50;
   --success: #43ac6a;
   --info: #5bc0de;
   --warning: #e99002;
   --danger: #f04124;
-  --light: #eeeeee;
-  --dark: #222222;
+  --light: #f8f9fa;
+  --dark: #1a1a2e;
   --white: #ffffff;
   --gray: #999999;
   --gray-dark: #333333;
-  --body-bg: #ffffff;
-  --body-color: #222222;
-  --link-color: #008cba;
-  --navbar-bg: #008cba;
+  --gray-light: #e0e0e0;
+
+  /* Food Category Colors */
+  --pizza: #ff6b35;
+  --pizza-light: #ff8c5a;
+  --sushi: #ff4757;
+  --sushi-light: #ff6b7a;
+  --burger: #ffa502;
+  --burger-light: #ffc048;
+  --salad: #6bcb77;
+  --salad-light: #8ed996;
+  --dessert: #ff77e6;
+  --dessert-light: #ff99f0;
+  --drink: #54a0ff;
+  --drink-light: #7ab8ff;
+
+  /* Warm Colors (Appetizing) */
+  --tomato: #ff4d4d;
+  --tomato-light: #ff6666;
+  --cheese: #ffd93d;
+  --cheese-light: #ffe56b;
+  --crust: #d4a574;
+  --crust-light: #e0b890;
+  --meat: #8b4513;
+  --meat-light: #a0522d;
+  --bacon: #c44e4e;
+  --bacon-light: #d66a6a;
+
+  /* Fresh Colors */
+  --lettuce: #6bcb77;
+  --lettuce-light: #8ed996;
+  --cucumber: #90be6d;
+  --cucumber-light: #a8d18d;
+  --avocado: #94c45a;
+  --avocado-light: #add975;
+  --lime: #c5d93e;
+  --lime-light: #d4e562;
+  --wasabi: #a8d94e;
+  --wasabi-light: #bce572;
+
+  /* Sauce Colors */
+  --ketchup: #d9381e;
+  --ketchup-light: #e55a3a;
+  --mustard: #ffc72c;
+  --mustard-light: #ffd65c;
+  --mayo: #fef9e7;
+  --mayo-light: #fefbe8;
+  --bbq: #7c3a2a;
+  --bbq-light: #944a36;
+  --soy: #5c4033;
+  --soy-light: #705040;
+
+  /* UI Colors */
+  --body-bg: #fffbf5;
+  --body-color: #1a1a2e;
+  --link-color: #ff6b35;
+  --navbar-bg: #ff6b35;
   --navbar-color: #ffffff;
+  --card-bg: #ffffff;
+  --card-shadow: rgba(255, 107, 53, 0.15);
+  --input-bg: #f8f9fa;
+  --input-border: #e0e0e0;
+  --badge-bg: #ffd93d;
+  --badge-color: #1a1a2e;
+
+  /* Gradient Colors */
+  --gradient-primary: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 100%);
+  --gradient-warm: linear-gradient(135deg, #ff6b35 0%, #ffd93d 100%);
+  --gradient-fresh: linear-gradient(135deg, #6bcb77 0%, #90be6d 100%);
+  --gradient-sweet: linear-gradient(135deg, #ff77e6 0%, #ff99f0 100%);
+
+  /* Text Colors */
+  --text-primary: #1a1a2e;
+  --text-secondary: #5a5a7a;
+  --text-muted: #9a9ab0;
+  --text-inverse: #ffffff;
+
+  /* Border Colors */
+  --border-light: #e8e8e8;
+  --border-medium: #d0d0d0;
+  --border-dark: #a0a0a0;
 }

@@ -1,15 +1,20 @@
-/* .container {
-  width: 100%;
-  max-width: var(--container-width);
-  padding-left: var(--container-padding-x);
-  padding-right: var(--container-padding-x);
-  margin-left: auto;
-  margin-right: auto;
-} */
+@layer container {
+  .container {
+    --_container-max: 1440px;
+    --_container-padding: var(--space-20);
 
-.container {
-  width: 100%;
-  max-width: var(--container-width);
-  padding-inline: var(--container-padding-x);
-  margin-inline: auto;
+    @media (width <= 90rem) {
+      --_container-padding: var(--space-16);
+    }
+
+    @media (width <= 47.9375rem) {
+      --_container-padding: var(--space-12);
+    }
+
+    width: 100%;
+    max-width: var(--_container-max);
+    margin-inline: auto;
+    padding-inline: var(--_container-padding);
+    box-sizing: border-box;
+  }
 }

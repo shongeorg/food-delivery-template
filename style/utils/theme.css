@@ -1,39 +1,61 @@
 [data-theme="dark"] {
-  --primary: #3a3f44;
-  --secondary: #7a8288;
+  /* Brand Colors - Dark Theme */
+  --primary: #ff6b35;
+  --primary-light: #ff8c5a;
+  --primary-dark: #e55a2b;
+  --secondary: #ffd93d;
+  --secondary-light: #ffe56b;
+  --secondary-dark: #e6c200;
+  --accent: #6bcb77;
+  --accent-light: #8ed996;
+  --accent-dark: #4caf50;
+  
+  /* Food Category Colors - Dark Theme */
+  --pizza: #ff6b35;
+  --pizza-light: #ff8c5a;
+  --sushi: #ff4757;
+  --sushi-light: #ff6b7a;
+  --burger: #ffa502;
+  --burger-light: #ffc048;
+  --salad: #6bcb77;
+  --salad-light: #8ed996;
+  --dessert: #ff77e6;
+  --dessert-light: #ff99f0;
+  --drink: #54a0ff;
+  --drink-light: #7ab8ff;
+  
+  /* UI Colors - Dark Theme */
   --success: #62c462;
   --info: #5bc0de;
   --warning: #f89406;
   --danger: #ee5f5b;
-  --light: #7a8288;
-  --dark: #272b30;
+  --light: #3a3f44;
+  --dark: #0d1117;
   --white: #ffffff;
-  --gray: #7a8288;
-  --gray-dark: #3a3f44;
-  --body-bg: #272b30;
-  --body-color: #c8c8c8;
-  --link-color: #ffffff;
-  --navbar-bg: #3a3f44;
-  --navbar-color: #c8c8c8;
+  --gray: #8b949e;
+  --gray-dark: #30363d;
+  --gray-light: #21262d;
+  
+  --body-bg: #0d1117;
+  --body-color: #e6e6e6;
+  --link-color: #ff6b35;
+  --navbar-bg: #161b22;
+  --navbar-color: #ffffff;
+  --card-bg: #161b22;
+  --card-shadow: rgba(255, 107, 53, 0.25);
+  --input-bg: #21262d;
+  --input-border: #30363d;
+  --badge-bg: #ffd93d;
+  --badge-color: #0d1117;
+  
+  /* Text Colors - Dark Theme */
+  --text-primary: #e6e6e6;
+  --text-secondary: #a0a0a0;
+  --text-muted: #707070;
+  --text-inverse: #0d1117;
+  
+  /* Border Colors - Dark Theme */
+  --border-light: #30363d;
+  --border-medium: #484f58;
+  --border-dark: #6e7681;
 }
-
-/* @media (prefers-color-scheme: dark) {
-  :root {
-    --primary: #3a3f44;
-    --secondary: #7a8288;
-    --success: #62c462;
-    --info: #5bc0de;
-    --warning: #f89406;
-    --danger: #ee5f5b;
-    --light: #7a8288;
-    --dark: #272b30;
-    --white: #ffffff;
-    --gray: #7a8288;
-    --gray-dark: #3a3f44;
-    --body-bg: #272b30;
-    --body-color: #c8c8c8;
-    --link-color: #ffffff;
-    --navbar-bg: #3a3f44;
-    --navbar-color: #c8c8c8;
-  }
-} */

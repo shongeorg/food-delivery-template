@@ -1,4 +1,4 @@
-@layer utils,base, components, blocks;
+@layer utils, base, components, blocks;
 
 @import "./utils/index.css" layer(utils);
 @import "./components/index.css" layer(components);
@@ -16,15 +16,24 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    transition: background-color 0.3s ease;
-    main {
-      flex: 1;
-    }
+    transition: background-color 0.3s ease, color 0.3s ease;
   }
+
+  body main {
+    flex: 1;
+  }
+
   html {
     scroll-behavior: smooth;
-    transition:
-      background-color 0.3s ease,
-      color 0.3s ease;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  *::before,
+  *::after {
+    box-sizing: inherit;
   }
 }

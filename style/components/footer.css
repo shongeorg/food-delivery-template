@@ -1,15 +1,14 @@
-.footer {
-  --_padding-footer: var(--space-15);
+@layer footer {
+  .footer {
+    --_bg-footer: light-dark(var(--dark), var(--gray-dark));
+    --_color-footer: light-dark(var(--white), var(--gray-light));
+    --_padding-footer: var(--space-24) 0;
+    --_border-top: light-dark(var(--gray-dark), var(--gray));
 
-  padding: var(--_padding-footer) 0;
-  background-color: var(--primary);
-  font-family: var(--second-family);
-
-  @media (width <= 1440px) {
-    --_padding-footer: var(--space-20);
-  }
-
-  @media (width <= 767px) {
-    --_padding-footer: var(--space-40);
+    background-color: var(--_bg-footer);
+    color: var(--_color-footer);
+    padding: var(--_padding-footer) 0;
+    border-top: 1px solid var(--_border-top);
+    margin-top: auto;
   }
 }

@@ -1,0 +1,129 @@
+.section-catalog {
+  --_padding-catalog: var(--space-40) 0;
+  --_gap-categories: var(--space-16);
+  --_gap-products: var(--space-24);
+
+  @media (width <= 90rem) {
+    --_padding-catalog: var(--space-32) 0;
+    --_gap-categories: var(--space-12);
+    --_gap-products: var(--space-20);
+  }
+
+  @media (width <= 47.9375rem) {
+    --_padding-catalog: var(--space-24) 0;
+    --_gap-categories: var(--space-10);
+    --_gap-products: var(--space-16);
+  }
+
+  padding-block: var(--_padding-catalog);
+}
+
+.catalog-categories {
+  display: flex;
+  gap: var(--_gap-categories);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-32);
+}
+
+.catalog-categories .category-tab {
+  --_bg-tab: var(--card-bg);
+  --_color-tab: var(--text-primary);
+  --_border-tab: var(--border-light);
+  --_padding-tab: var(--space-12) var(--space-20);
+  --_font-size-tab: var(--space-16);
+
+  @media (width <= 47.9375rem) {
+    --_padding-tab: var(--space-10) var(--space-16);
+    --_font-size-tab: var(--space-14);
+  }
+
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
+  padding: var(--_padding-tab);
+  background-color: var(--_bg-tab);
+  color: var(--_color-tab);
+  border: 2px solid var(--_border-tab);
+  border-radius: var(--space-50);
+  font-size: var(--_font-size-tab);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.catalog-categories .category-tab:hover {
+  --_bg-tab: var(--primary-light);
+  --_color-tab: var(--white);
+  --_border-tab: var(--primary-light);
+}
+
+.catalog-categories .category-tab--active {
+  --_bg-tab: var(--primary);
+  --_color-tab: var(--white);
+  --_border-tab: var(--primary);
+}
+
+.catalog-categories .category-tab--pizza {
+  --_color-tab: var(--pizza);
+}
+
+.catalog-categories .category-tab--pizza.category-tab--active {
+  --_bg-tab: var(--pizza);
+  --_color-tab: var(--white);
+}
+
+.catalog-categories .category-tab--sushi {
+  --_color-tab: var(--sushi);
+}
+
+.catalog-categories .category-tab--sushi.category-tab--active {
+  --_bg-tab: var(--sushi);
+  --_color-tab: var(--white);
+}
+
+.catalog-categories .category-tab--burger {
+  --_color-tab: var(--burger);
+}
+
+.catalog-categories .category-tab--burger.category-tab--active {
+  --_bg-tab: var(--burger);
+  --_color-tab: var(--white);
+}
+
+.catalog-categories .category-tab--salad {
+  --_color-tab: var(--salad);
+}
+
+.catalog-categories .category-tab--salad.category-tab--active {
+  --_bg-tab: var(--salad);
+  --_color-tab: var(--white);
+}
+
+.catalog-categories .category-tab--dessert {
+  --_color-tab: var(--dessert);
+}
+
+.catalog-categories .category-tab--dessert.category-tab--active {
+  --_bg-tab: var(--dessert);
+  --_color-tab: var(--white);
+}
+
+.catalog-categories .category-tab--drink {
+  --_color-tab: var(--drink);
+}
+
+.catalog-categories .category-tab--drink.category-tab--active {
+  --_bg-tab: var(--drink);
+  --_color-tab: var(--white);
+}
+
+.catalog-products {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--_gap-products);
+
+  @media (width <= 47.9375rem) {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}

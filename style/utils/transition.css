@@ -5,6 +5,7 @@
 :root {
   --transition-speed: 400ms;
   --transition-easing: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
 ::view-transition-old(root) {
@@ -58,4 +59,15 @@ body {
   transition:
     background-color var(--transition-speed) var(--transition-easing),
     color var(--transition-speed) var(--transition-easing);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

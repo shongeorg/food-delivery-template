@@ -1,0 +1,18 @@
+.section-title {
+  --_font-size-title: clamp(var(--space-28), 5vw, var(--space-40));
+  --_font-weight-title: 800;
+  --_color-title: light-dark(var(--text-primary), var(--white));
+  --_margin-bottom: var(--space-40);
+
+  @media (width <= 47.9375rem) {
+    --_margin-bottom: var(--space-32);
+  }
+
+  font-size: var(--_font-size-title);
+  font-weight: var(--_font-weight-title);
+  text-align: center;
+  color: var(--_color-title);
+  margin: 0 0 var(--_margin-bottom);
+  text-wrap: balance;
+  line-height: 1.2;
+}

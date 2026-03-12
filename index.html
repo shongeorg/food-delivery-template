@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>site template: Home</title>
+    <title>Food Delivery - Головна</title>
     <link rel="stylesheet" href="/style/index.css" />
     <script>
       (function () {
@@ -22,111 +22,485 @@
         <ul class="nav-list">
           <li class="nav-item">
             <a href="/" class="nav-link">
-              <img src="/images/logo.jpg" alt="logo image" class="nav-logo" />
+              <span class="nav-emoji">🍕</span>
             </a>
           </li>
         </ul>
 
         <ul class="nav-list nav-list--desktop">
           <li class="nav-item nav-item--active">
-            <a href="/" class="nav-link"> home </a>
+            <a href="/" class="nav-link">Головна</a>
           </li>
           <li class="nav-item">
-            <a href="/about" class="nav-link"> about </a>
+            <a href="/catalog" class="nav-link">Меню</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">Про нас</a>
           </li>
         </ul>
 
         <ul class="nav-list nav-list--desktop">
           <li class="nav-item">
-            <a href="/login" class="nav-link"> login </a>
+            <a href="/account" class="nav-link">
+              <span class="nav-avatar">👤</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="/cart" class="nav-link btn btn--secondary btn--icon">
+              🛒
+            </a>
           </li>
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
           </li>
         </ul>
 
         <ul class="nav-list nav-list--burger">
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
           </li>
           <li class="nav-item">
-            <a href="#" class="nav-link btn--burger">🎂</a>
+            <a href="#" class="nav-link btn--burger">☰</a>
           </li>
         </ul>
 
         <ul class="nav-list nav-list--burger burger-menu">
+          <li class="nav-item nav-item--burger-close">
+            <a
+              href="#"
+              class="nav-link btn--burger-close"
+              aria-label="Закрити меню"
+              >✕</a
+            >
+          </li>
           <li class="nav-item nav-item--active">
-            <a href="/" class="nav-link"> home </a>
+            <a href="/" class="nav-link">Головна</a>
           </li>
           <li class="nav-item">
-            <a href="/about" class="nav-link"> about </a>
+            <a href="/catalog" class="nav-link">Меню</a>
           </li>
           <li class="nav-item">
-            <a href="/login" class="nav-link"> login </a>
+            <a href="/about" class="nav-link">Про нас</a>
           </li>
           <li class="nav-item">
-            <a href="#" class="nav-link btn--burger">🎂</a>
+            <a href="/account" class="nav-link">Кабінет</a>
+          </li>
+          <li class="nav-item">
+            <a href="/cart" class="nav-link">Кошик 🛒</a>
           </li>
         </ul>
       </nav>
     </header>
+
     <main>
+      <!-- Hero Section -->
       <section class="section section-hero">
         <article class="section-hero-content container">
-          <h1 class="section-hero-heading">
-            Home page stacked content the easy way
-          </h1>
-          <p class="section-hero-subtitle">Core System & Logic</p>
+          <h1 class="section-hero-heading">Смачна їжа з доставкою до дверей</h1>
+          <p class="section-hero-subtitle">
+            Піца, суші, бургери та багато іншого. Гаряче, швидко, смачно!
+          </p>
+          <div class="hero-actions">
+            <!-- OLD: <div style="display: flex; gap: var(--space-16); flex-wrap: wrap; margin-top: var(--space-24);"> -->
+            <a href="/catalog" class="btn btn--lg btn--pizza"
+              >🍕 Замовити зараз</a
+            >
+            <a href="#popular" class="btn btn--lg btn--outline"
+              >👀 Дивитись меню</a
+            >
+          </div>
         </article>
-        <img
-          class="section-hero-cover"
-          src="images/hero-cover.jpg"
-          alt="section-hero-cover"
-        />
+        <picture>
+          <source
+            media="(max-width: 768px)"
+            srcset="
+              https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=768&h=1024&fit=crop
+            "
+          />
+          <source
+            media="(max-width: 1024px)"
+            srcset="
+              https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1024&h=768&fit=crop
+            "
+          />
+          <img
+            class="section-hero-cover"
+            src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=1920&h=1080&fit=crop"
+            alt="Смачна піца"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </picture>
       </section>
-      <section class="section section-hero">
-        <article class="section-hero-content container">
-          <h1 class="section-hero-heading">Propulsion & Gravity Offset</h1>
-          <p class="section-hero-subtitle">Core System & Logic</p>
-        </article>
-        <img
-          class="section-hero-cover"
-          src="images/hero-cover2.jpg"
-          alt="section-hero-cover"
-        />
+
+      <!-- Categories Section -->
+      <section class="section section-catalog container">
+        <h2 class="section-title">Категорії</h2>
+        <div class="catalog-categories">
+          <a href="#pizza" class="category-tab category-tab--pizza">
+            🍕 Піца
+          </a>
+          <a href="#sushi" class="category-tab category-tab--sushi">
+            🍣 Суші
+          </a>
+          <a href="#burgers" class="category-tab category-tab--burger">
+            🍔 Бургери
+          </a>
+          <a href="#salads" class="category-tab category-tab--salad">
+            🥗 Салати
+          </a>
+          <a href="#desserts" class="category-tab category-tab--dessert">
+            🍰 Десерти
+          </a>
+          <a href="#drinks" class="category-tab category-tab--drink">
+            🥤 Напої
+          </a>
+        </div>
       </section>
-      <section class="section section-hero">
-        <article class="section-hero-content container">
-          <h1 class="section-hero-heading">
-            Home page stacked content the easy way
-          </h1>
-          <p class="section-hero-subtitle">Market Deployment Hub</p>
-        </article>
-        <img
-          class="section-hero-cover"
-          src="images/hero-cover3.jpg"
-          alt="section-hero-cover"
-        />
+
+      <!-- Popular Products Section -->
+      <section id="popular" class="section section-catalog container">
+        <h2 class="section-title">Популярне</h2>
+        <div class="catalog-products">
+          <!-- Product Card 1 - Pizza -->
+          <article class="product-card">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=320&h=240&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=480&h=320&fit=crop
+                "
+              />
+              <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&h=400&fit=crop"
+                alt="Пеппероні піца"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-content">
+              <div class="product-header">
+                <h3 class="product-title">Пеппероні</h3>
+                <span class="product-badge">🔥 Хіт</span>
+              </div>
+              <p class="product-description">
+                Класична піца з пікантною ковбаскою пеппероні та сиром моцарела
+              </p>
+              <div class="product-meta">
+                <span class="product-weight">⚖ 350г</span>
+                <span class="product-calories">🔥 280 ккал</span>
+              </div>
+              <div class="product-footer">
+                <div class="product-price">
+                  249<span class="product-price-currency">₴</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn--pizza btn--sm">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 - Sushi -->
+          <article class="product-card">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=320&h=240&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=480&h=320&fit=crop
+                "
+              />
+              <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=600&h=400&fit=crop"
+                alt="Філадельфія суші"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-content">
+              <div class="product-header">
+                <h3 class="product-title">Філадельфія</h3>
+                <span class="product-badge" style="--_bg-badge: var(--sushi)"
+                  >⭐ Топ</span
+                >
+              </div>
+              <p class="product-description">
+                Ніжний лосось, вершковий сир, огірок та рис в обгортці з норі
+              </p>
+              <div class="product-meta">
+                <span class="product-weight">⚖ 280г</span>
+                <span class="product-calories">🔥 190 ккал</span>
+              </div>
+              <div class="product-footer">
+                <div class="product-price">
+                  329<span class="product-price-currency">₴</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn--sushi btn--sm">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 - Burger -->
+          <article class="product-card">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=320&h=240&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=480&h=320&fit=crop
+                "
+              />
+              <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=400&fit=crop"
+                alt="Чізбургер"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-content">
+              <div class="product-header">
+                <h3 class="product-title">Чізбургер Де Люкс</h3>
+                <span class="product-badge" style="--_bg-badge: var(--burger)"
+                  >🍔</span
+                >
+              </div>
+              <p class="product-description">
+                Сочна яловича котлета, сир чеддер, свіжі овочі та фірмовий соус
+              </p>
+              <div class="product-meta">
+                <span class="product-weight">⚖ 420г</span>
+                <span class="product-calories">🔥 520 ккал</span>
+              </div>
+              <div class="product-footer">
+                <div class="product-price">
+                  189<span class="product-price-currency">₴</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn--burger btn--sm">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 4 - Salad -->
+          <article class="product-card">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=320&h=240&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=480&h=320&fit=crop
+                "
+              />
+              <img
+                class="product-image"
+                src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&h=400&fit=crop"
+                alt="Цезар салат"
+                loading="lazy"
+              />
+            </picture>
+            <div class="product-content">
+              <div class="product-header">
+                <h3 class="product-title">Цезар з куркою</h3>
+                <span class="product-badge" style="--_bg-badge: var(--salad)"
+                  >🥗</span
+                >
+              </div>
+              <p class="product-description">
+                Свіжий салат романо, курка гриль, пармезан, крутони та соус
+                цезар
+              </p>
+              <div class="product-meta">
+                <span class="product-weight">⚖ 300г</span>
+                <span class="product-calories">🔥 220 ккал</span>
+              </div>
+              <div class="product-footer">
+                <div class="product-price">
+                  169<span class="product-price-currency">₴</span>
+                </div>
+                <div class="product-actions">
+                  <button class="btn btn--accent btn--sm">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: var(--space-32)">
+          <a href="/catalog" class="btn btn--lg btn--outline"
+            >Дивитись все меню →</a
+          >
+        </div>
+      </section>
+
+      <!-- Pure CSS Slider Section -->
+      <section class="section section-slider container">
+        <h2 class="section-title">Спеціальні пропозиції</h2>
+        <div class="slider-container">
+          <div class="slide">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1513104890138-7c749659a591?w=480&h=360&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1513104890138-7c749659a591?w=768&h=576&fit=crop
+                "
+              />
+              <img
+                src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&h=600&fit=crop"
+                alt="Свіжа піца"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=480&h=360&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=768&h=576&fit=crop
+                "
+              />
+              <img
+                src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800&h=600&fit=crop"
+                alt="Суші сет"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=480&h=360&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=768&h=576&fit=crop
+                "
+              />
+              <img
+                src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&h=600&fit=crop"
+                alt="Смачний бургер"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+          <div class="slide">
+            <picture>
+              <source
+                media="(max-width: 480px)"
+                srcset="
+                  https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=480&h=360&fit=crop
+                "
+              />
+              <source
+                media="(max-width: 768px)"
+                srcset="
+                  https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=768&h=576&fit=crop
+                "
+              />
+              <img
+                src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&h=600&fit=crop"
+                alt="Здорова їжа"
+                loading="lazy"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Section -->
+      <section class="section section-features container">
+        <h2 class="section-title">Чому обирають нас</h2>
+        <div class="features-grid">
+          <article class="feature-card">
+            <h3>🚀 Швидка доставка</h3>
+            <p>Доставимо за 30-60 хвилин або піца безкоштовно!</p>
+          </article>
+          <article class="feature-card">
+            <h3>👨‍🍳 Свіжі інгредієнти</h3>
+            <p>Використовуємо тільки найсвіжіші продукти щодня</p>
+          </article>
+          <article class="feature-card">
+            <h3>💳 Зручна оплата</h3>
+            <p>Оплачуйте карткою онлайн або готівкою при отриманні</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="section section-cta container">
+        <div class="cta-content">
+          <h2 class="section-title">Готові замовити?</h2>
+          <p>Перегляньте наше повне меню та оберіть улюблені страви</p>
+          <a href="/catalog" class="btn btn--lg btn--pizza">Перейти до меню</a>
+        </div>
       </section>
     </main>
+
     <footer class="footer">
       <nav class="nav container">
         <ul class="nav-list">
           <li class="nav-item nav-item--active">
-            <a href="/" class="nav-link"> home </a>
+            <a href="/" class="nav-link">Головна</a>
           </li>
           <li class="nav-item">
-            <a href="/about" class="nav-link"> about </a>
+            <a href="/catalog" class="nav-link">Меню</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">Про нас</a>
+          </li>
+          <li class="nav-item">
+            <a href="/account" class="nav-link">Кабінет</a>
           </li>
         </ul>
 
         <ul class="nav-list">
           <li class="nav-item">
-            <a href="#" class="nav-link"> c 2026 </a>
+            <a href="#" class="nav-link">© 2026 Food Delivery</a>
           </li>
         </ul>
       </nav>
     </footer>
+
     <script type="module" src="/index.js"></script>
   </body>
 </html>

@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Оформлення замовлення - Food Delivery</title>
+    <link rel="stylesheet" href="/style/index.css" />
+    <script>
+      (function () {
+        const saved = localStorage.getItem("theme");
+        const system = window.matchMedia("(prefers-color-scheme: dark)").matches
+          ? "dark"
+          : "light";
+        document.documentElement.setAttribute("data-theme", saved || system);
+      })();
+    </script>
+  </head>
+
+  <body>
+    <header class="header">
+      <nav class="nav container">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link">
+              <span style="font-size: var(--space-28);">🍕</span>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--desktop">
+          <li class="nav-item">
+            <a href="/" class="nav-link">Головна</a>
+          </li>
+          <li class="nav-item">
+            <a href="/catalog" class="nav-link">Меню</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">Про нас</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--desktop">
+          <li class="nav-item">
+            <a href="/account" class="nav-link">
+              <span style="font-size: var(--space-20);">👤</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="/cart" class="nav-link btn btn--secondary btn--icon">
+              🛒
+            </a>
+          </li>
+          <li class="nav-item btn-open">
+            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--burger">
+          <li class="nav-item btn-open">
+            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
+          </li>
+          <li class="nav-item">
+            <a href="#" class="nav-link btn--burger">☰</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list nav-list--burger burger-menu">
+          <li class="nav-item nav-item--burger-close">
+            <a href="#" class="nav-link btn--burger-close" aria-label="Закрити меню">✕</a>
+          </li>
+          <li class="nav-item">
+            <a href="/" class="nav-link">Головна</a>
+          </li>
+          <li class="nav-item">
+            <a href="/catalog" class="nav-link">Меню</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">Про нас</a>
+          </li>
+          <li class="nav-item">
+            <a href="/account" class="nav-link">Кабінет</a>
+          </li>
+          <li class="nav-item">
+            <a href="/cart" class="nav-link">Кошик 🛒</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section container">
+        <h2 class="section-title">Оформлення замовлення</h2>
+
+        <div class="cart-layout">
+          <!-- Checkout Form -->
+          <form class="form checkout-form">
+            <h3 class="checkout-form-title">📍 Дані доставки</h3>
+
+            <div class="form-group">
+              <label class="form-label">Тип доставки</label>
+              <div class="form-radio-group">
+                <label class="form-checkbox">
+                  <input type="radio" name="delivery" checked />
+                  <span>🚚 Доставка</span>
+                </label>
+                <label class="form-checkbox">
+                  <input type="radio" name="delivery" />
+                  <span>🏪 Самовивіз</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Ваше ім'я *</label>
+              <input
+                type="text"
+                id="name"
+                class="form-input"
+                placeholder="Іван Петренко"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Телефон *</label>
+              <input
+                type="tel"
+                id="phone"
+                class="form-input"
+                placeholder="+38 (0__) ___-__-__"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="email@example.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="address" class="form-label">Адреса доставки *</label>
+              <input
+                type="text"
+                id="address"
+                class="form-input"
+                placeholder="вул. Хрещатик, 1, кв. 10"
+                required
+              />
+            </div>
+
+            <div class="form-group form-grid-2">
+              <div>
+                <label for="city" class="form-label">Місто *</label>
+                <input
+                  type="text"
+                  id="city"
+                  class="form-input"
+                  placeholder="Київ"
+                  required
+                />
+              </div>
+              <div>
+                <label for="building" class="form-label">Будинок *</label>
+                <input
+                  type="text"
+                  id="building"
+                  class="form-input"
+                  placeholder="1"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-group form-grid-2">
+              <div>
+                <label for="entrance" class="form-label">Під'їзд</label>
+                <input
+                  type="text"
+                  id="entrance"
+                  class="form-input"
+                  placeholder="1"
+                />
+              </div>
+              <div>
+                <label for="floor" class="form-label">Поверх</label>
+                <input
+                  type="text"
+                  id="floor"
+                  class="form-input"
+                  placeholder="5"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="comment" class="form-label">Коментар до замовлення</label>
+              <textarea
+                id="comment"
+                class="form-textarea form-textarea--tall"
+                placeholder="Наприклад: не дзвонити в двері, зателефонувати за 5 хвилин"
+              ></textarea>
+            </div>
+
+            <h3 class="checkout-form-subtitle">💳 Спосіб оплати</h3>
+
+            <div class="form-group">
+              <label class="form-checkbox">
+                <input type="radio" name="payment" value="card" />
+                <span>💳 Карткою онлайн</span>
+              </label>
+              <label class="form-checkbox">
+                <input type="radio" name="payment" value="cash" checked />
+                <span>💵 Готівкою кур'єру</span>
+              </label>
+              <label class="form-checkbox">
+                <input type="radio" name="payment" value="terminal" />
+                <span>📱 Карткою кур'єру</span>
+              </label>
+            </div>
+
+            <div class="form-actions form-actions--right" style="margin-top: var(--space-24);">
+              <a href="/cart" class="btn btn--ghost">← Назад до кошика</a>
+              <button type="submit" class="btn btn--lg btn--pizza">
+                Підтвердити замовлення
+              </button>
+            </div>
+          </form>
+
+          <!-- Order Summary -->
+          <aside class="cart-summary">
+            <h3 class="cart-summary-title">Ваше замовлення</h3>
+
+            <!-- Order Items -->
+            <div class="order-summary-list">
+              <!-- OLD: <div style="display: flex; flex-direction: column; gap: var(--space-12); margin-bottom: var(--space-16); padding-bottom: var(--space-16); border-bottom: 2px solid var(--border-light);"> -->
+              <div class="order-summary-item">
+                <!-- OLD: <div style="display: flex; justify-content: space-between; gap: var(--space-12);"> -->
+                <span class="order-summary-item__name">
+                  2× Пеппероні
+                </span>
+                <span class="order-summary-item__price">498 ₴</span>
+              </div>
+              <div class="order-summary-item">
+                <span class="order-summary-item__name">
+                  1× Філадельфія
+                </span>
+                <span class="order-summary-item__price">329 ₴</span>
+              </div>
+              <div class="order-summary-item">
+                <span class="order-summary-item__name">
+                  3× Чізбургер
+                </span>
+                <span class="order-summary-item__price">567 ₴</span>
+              </div>
+            </div>
+            
+            <div class="cart-summary-row">
+              <span class="cart-summary-label">Підсумок</span>
+              <span class="cart-summary-value">1 394 ₴</span>
+            </div>
+            
+            <div class="cart-summary-row">
+              <span class="cart-summary-label">Доставка</span>
+              <span class="cart-summary-value cart-summary-value--success">Безкоштовно</span>
+            </div>
+
+            <div class="cart-summary-row">
+              <span class="cart-summary-label">Знижка</span>
+              <span class="cart-summary-value cart-summary-value--danger">− 0 ₴</span>
+            </div>
+            
+            <div class="cart-summary-row cart-summary-row--total">
+              <span class="cart-summary-label">Разом</span>
+              <span class="cart-summary-value">1 394 ₴</span>
+            </div>
+
+            <p style="text-align: center; font-size: var(--space-13); color: var(--text-muted); margin: var(--space-16) 0 0;">
+              ⏱ Час доставки: 30-45 хв
+            </p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <nav class="nav container">
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="/" class="nav-link">Головна</a>
+          </li>
+          <li class="nav-item">
+            <a href="/catalog" class="nav-link">Меню</a>
+          </li>
+          <li class="nav-item">
+            <a href="/about" class="nav-link">Про нас</a>
+          </li>
+          <li class="nav-item">
+            <a href="/account" class="nav-link">Кабінет</a>
+          </li>
+        </ul>
+
+        <ul class="nav-list">
+          <li class="nav-item">
+            <a href="#" class="nav-link">© 2026 Food Delivery</a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script type="module" src="/index.js"></script>
+  </body>
+</html>

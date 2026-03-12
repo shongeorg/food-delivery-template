@@ -1,0 +1,137 @@
+.btn {
+  --_padding-btn: var(--space-14) var(--space-24);
+  --_bg-btn: var(--primary);
+  --_color-btn: var(--white);
+  --_font-size-btn: var(--space-16);
+  --_font-weight-btn: 600;
+  --_border-radius-btn: var(--space-12);
+  --_transition-btn: 0.3s ease;
+
+  @media (width <= 90rem) {
+    --_padding-btn: var(--space-12) var(--space-20);
+    --_font-size-btn: var(--space-15);
+  }
+
+  @media (width <= 47.9375rem) {
+    --_padding-btn: var(--space-10) var(--space-16);
+    --_font-size-btn: var(--space-14);
+  }
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-8);
+  padding: var(--_padding-btn);
+  background-color: var(--_bg-btn);
+  color: var(--_color-btn);
+  border: none;
+  border-radius: var(--_border-radius-btn);
+  font-size: var(--_font-size-btn);
+  font-weight: var(--_font-weight-btn);
+  font-family: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: var(--_transition-btn);
+  white-space: nowrap;
+}
+
+.btn:hover {
+  --_bg-btn: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 var(--space-8) var(--space-16) var(--card-shadow);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+.btn:disabled {
+  --_bg-btn: var(--gray);
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn--secondary {
+  --_bg-btn: var(--secondary);
+  --_color-btn: var(--text-primary);
+}
+
+.btn--secondary:hover {
+  --_bg-btn: var(--secondary-dark);
+}
+
+.btn--accent {
+  --_bg-btn: var(--accent);
+}
+
+.btn--accent:hover {
+  --_bg-btn: var(--accent-dark);
+}
+
+.btn--pizza {
+  --_bg-btn: var(--pizza);
+}
+
+.btn--pizza:hover {
+  --_bg-btn: var(--pizza-light);
+}
+
+.btn--sushi {
+  --_bg-btn: var(--sushi);
+}
+
+.btn--sushi:hover {
+  --_bg-btn: var(--sushi-light);
+}
+
+.btn--burger {
+  --_bg-btn: var(--burger);
+}
+
+.btn--burger:hover {
+  --_bg-btn: var(--burger-light);
+}
+
+.btn--outline {
+  --_bg-btn: transparent;
+  --_color-btn: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.btn--outline:hover {
+  --_bg-btn: var(--primary);
+  --_color-btn: var(--white);
+}
+
+.btn--ghost {
+  --_bg-btn: transparent;
+  --_color-btn: var(--text-primary);
+}
+
+.btn--ghost:hover {
+  --_bg-btn: var(--gray-light);
+}
+
+.btn--lg {
+  --_padding-btn: var(--space-16) var(--space-32);
+  --_font-size-btn: var(--space-18);
+}
+
+.btn--sm {
+  --_padding-btn: var(--space-8) var(--space-16);
+  --_font-size-btn: var(--space-14);
+}
+
+.btn--icon {
+  --_padding-btn: var(--space-12);
+  --_border-radius-btn: 50%;
+}
+
+.btn--full {
+  width: 100%;
+}
