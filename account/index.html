@@ -88,41 +88,41 @@
     </header>
 
     <main>
-      <section class="section container" style="padding-block: var(--space-40);">
-        <div style="display: grid; grid-template-columns: 280px 1fr; gap: var(--space-32);">
-          
+      <section class="section container">
+        <div class="account-layout">
+
           <!-- Sidebar -->
-          <aside style="background: var(--card-bg); border-radius: var(--space-20); padding: var(--space-24); box-shadow: 0 var(--space-8) var(--space-24) var(--card-shadow); height: fit-content; position: sticky; top: var(--space-100);">
-            <div style="text-align: center; margin-bottom: var(--space-24);">
-              <div style="width: var(--space-80); height: var(--space-80); border-radius: 50%; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-16); font-size: var(--space-40);">
+          <aside class="account-sidebar-card">
+            <div class="account-sidebar">
+              <div class="account-avatar">
                 👤
               </div>
-              <h3 style="font-size: var(--space-18); font-weight: 700; margin: 0 0 var(--space-4);">Гість</h3>
-              <p style="font-size: var(--space-14); color: var(--text-muted); margin: 0;">Увійдіть для доступу</p>
+              <h3 class="account-sidebar-title">Гість</h3>
+              <p class="account-sidebar-text">Увійдіть для доступу</p>
             </div>
-            
-            <nav style="display: flex; flex-direction: column; gap: var(--space-8);">
+
+            <nav class="account-nav">
               <a href="#login" class="btn btn--full btn--pizza">🔐 Увійти</a>
               <a href="#register" class="btn btn--full btn--outline">📝 Реєстрація</a>
             </nav>
 
-            <div style="margin-top: var(--space-24); padding-top: var(--space-24); border-top: 2px solid var(--border-light);">
-              <p style="font-size: var(--space-13); color: var(--text-muted); margin: 0 0 var(--space-12);">
+            <div class="account-divider">
+              <p class="account-sidebar-text">
                 🎁 Перша доставка безкоштовна!
               </p>
-              <p style="font-size: var(--space-13); color: var(--text-muted); margin: 0;">
+              <p class="account-sidebar-text">
                 📍 Відстежуйте замовлення
               </p>
             </div>
           </aside>
 
           <!-- Main Content -->
-          <div style="display: flex; flex-direction: column; gap: var(--space-24);">
-            
+          <div class="account-content">
+
             <!-- Login Form -->
-            <div id="login" style="background: var(--card-bg); border-radius: var(--space-20); padding: var(--space-32); box-shadow: 0 var(--space-8) var(--space-24) var(--card-shadow);">
-              <h2 style="font-size: var(--space-24); font-weight: 700; margin: 0 0 var(--space-24);">🔐 Вхід в кабінет</h2>
-              
+            <div id="login" class="account-form-card">
+              <h2 class="account-form-title">🔐 Вхід в кабінет</h2>
+
               <form class="form">
                 <div class="form-group">
                   <label for="login-email" class="form-label">Email або телефон</label>
@@ -144,34 +144,33 @@
                   />
                 </div>
 
-                <div class="form-group" style="flex-direction: row; justify-content: space-between; align-items: center;">
-                  <label class="form-checkbox" style="margin: 0;">
+                <div class="form-group form-group--row-between">
+                  <label class="form-checkbox form-checkbox--inline">
                     <input type="checkbox" />
-                    <span style="font-size: var(--space-14);">Запам'ятати мене</span>
+                    <span>Запам'ятати мене</span>
                   </label>
-                  <a href="#" style="font-size: var(--space-14); color: var(--link-color); text-decoration: none;">Забули пароль?</a>
+                  <a href="#" class="link-forgot-password">Забули пароль?</a>
                 </div>
 
                 <div class="form-actions">
                   <button type="submit" class="btn btn--lg btn--pizza btn--full">Увійти</button>
                 </div>
 
-                <div style="text-align: center; margin-top: var(--space-24); padding-top: var(--space-24); border-top: 2px solid var(--border-light);">
-                  <p style="font-size: var(--space-14); color: var(--text-secondary); margin: 0 0 var(--space-16);">
+                <div class="account-divider">
+                  <p class="account-form-text">
                     або увійти через
                   </p>
-                  <div style="display: flex; gap: var(--space-12); justify-content: center;">
-                    <button type="button" class="btn btn--secondary" style="font-size: var(--space-20);">G</button>
-                    <button type="button" class="btn btn--secondary" style="font-size: var(--space-20);">f</button>
-                    <button type="button" class="btn btn--secondary" style="font-size: var(--space-20);"></button>
+                  <div class="account-social-buttons">
+                    <button type="button" class="btn btn--secondary btn--social">G</button>
+                    <button type="button" class="btn btn--secondary btn--social"></button>
                   </div>
                 </div>
               </form>
             </div>
 
             <!-- Register Form -->
-            <div id="register" style="background: var(--card-bg); border-radius: var(--space-20); padding: var(--space-32); box-shadow: 0 var(--space-8) var(--space-24) var(--card-shadow);">
-              <h2 style="font-size: var(--space-24); font-weight: 700; margin: 0 0 var(--space-24);">📝 Реєстрація</h2>
+            <div id="register" class="account-form-card">
+              <h2 class="account-form-title">📝 Реєстрація</h2>
               
               <form class="form">
                 <div class="form-group">
@@ -222,8 +221,8 @@
                 <div class="form-group">
                   <label class="form-checkbox">
                     <input type="checkbox" required />
-                    <span style="font-size: var(--space-14);">
-                      Я погоджуюсь з <a href="#" style="color: var(--link-color);">умовами використання</a> та <a href="#" style="color: var(--link-color);">політикою конфіденційності</a>
+                    <span>
+                      Я погоджуюсь з <a href="#" class="link">умовами використання</a> та <a href="#" class="link">політикою конфіденційності</a>
                     </span>
                   </label>
                 </div>
@@ -235,13 +234,13 @@
             </div>
 
             <!-- Recent Orders (Preview) -->
-            <div style="background: var(--card-bg); border-radius: var(--space-20); padding: var(--space-32); box-shadow: 0 var(--space-8) var(--space-24) var(--card-shadow);">
-              <h2 style="font-size: var(--space-24); font-weight: 700; margin: 0 0 var(--space-24);">📦 Останні замовлення</h2>
+            <div class="account-form-card">
+              <h2 class="account-form-title">📦 Останні замовлення</h2>
               
-              <div style="text-align: center; padding: var(--space-40); color: var(--text-muted);">
-                <p style="font-size: var(--space-48); margin-bottom: var(--space-16);">📦</p>
-                <p style="font-size: var(--space-16); margin: 0 0 var(--space-8);">Увійдіть щоб побачити історію замовлень</p>
-                <p style="font-size: var(--space-14);">Ваші замовлення з'являться тут після авторизації</p>
+              <div class="account-empty">
+                <p class="account-empty-icon">📦</p>
+                <p class="account-empty-text">Увійдіть щоб побачити історію замовлень</p>
+                <p class="account-empty-hint">Ваші замовлення з'являться тут після авторизації</p>
               </div>
             </div>
 
