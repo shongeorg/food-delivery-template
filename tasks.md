@@ -1,89 +1,163 @@
-<div class="section-slider">
-  <nav class="slider-nav">
-    <a href="#slide-1" class="nav-btn">Prev</a>
-    <a href="#slide-2" class="nav-btn">Next</a>
-  </nav>
+# Tasks - Test Results & Action Items
 
-  <div class="slider-container">
-    <div class="slide" id="slide-1">
-      <picture>...</picture>
-    </div>
-    <div class="slide" id="slide-2">
-      <picture>...</picture>
-    </div>
-    </div>
-</div>
+## 📊 Test Results Summary
 
-.section-slider .slider-container {
-  display: flex;
-  gap: var(--_slide-gap);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-}
+### ✅ Accessibility (a11y) - 93/100 Mobile, 81/100 Desktop
 
+**Passed:**
+- ✅ All images have alt text (9/9)
+- ✅ All links have accessible names (30/30)
+- ✅ Proper heading hierarchy (H1-H6)
+- ✅ Page has language attribute (uk)
+- ✅ Focus indicators are visible
+- ✅ ARIA labels present on interactive elements
+- ✅ No duplicate IDs
+- ✅ Keyboard navigation works
+- ✅ No keyboard traps
 
-Ответ Gemini
-Для керування прокруткою через кнопки у сучасному CSS використовується властивість scroll-timeline (або scroll-view) у поєднанні з новими функціями CSS-тригерів, але для функціональних кнопок Prev/Next (щоб вони реально гортали контент) стандартний Scroll Snap все ще потребує або <a> з якорями, або JS.
+**Failed:**
+- ❌ All buttons have accessible names (some buttons missing names)
+- ❌ ARIA roles are valid (some invalid roles detected)
+- ❌ Color contrast check (sample failed)
+- ⚠️ Skip to main content link not found (recommended)
 
-Однак, якщо ти хочеш реалізувати це на чистому CSS за допомогою сучасних API, найкращий спосіб — це використання Scroll Snap та ідентифікаторів.
+---
 
-1. HTML: Додавання ID та кнопок
-Додай ID кожному слайду та посилання на них.
+### ✅ SEO - 96/100 Mobile, 99/100 Desktop
 
-HTML
-<div class="section-slider">
-  <nav class="slider-nav">
-    <a href="#slide-1" class="nav-btn">Prev</a>
-    <a href="#slide-2" class="nav-btn">Next</a>
-  </nav>
+**Passed:**
+- ✅ Meta viewport tag
+- ✅ Document title
+- ✅ Meta description
+- ✅ Crawlable links
+- ✅ Structured data (partial)
 
-  <div class="slider-container">
-    <div class="slide" id="slide-1">
-      <picture>...</picture>
-    </div>
-    <div class="slide" id="slide-2">
-      <picture>...</picture>
-    </div>
-    </div>
-</div>
-2. CSS: Плавна прокрутка
-Ти вже використовуєш scroll-behavior: smooth, що змушує браузер плавно переходити до слайда при кліку на посилання-якір.
+**To Improve:**
+- ⚠️ Add skip-to-main-content link
+- ⚠️ Add more structured data (Schema.org)
 
-CSS
-.section-slider .slider-container {
-  display: flex;
-  gap: var(--_slide-gap);
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
-}
-3. "Новий API": CSS Anchor Positioning (якщо кнопки мають бути прив'язані до слайдів)
-Якщо ти мав на увазі Anchor Positioning API, то він дозволяє кнопкам "ліпитися" до країв контейнера або конкретних елементів без position: relative на батьківському елементі.
+---
 
+### ✅ Best Practices - 95/100 Mobile, 85/100 Desktop
 
-.slider-container {
-  anchor-name: --main-slider;
-}
+**Passed:**
+- ✅ No deprecated APIs
+- ✅ No JavaScript errors
+- ✅ HTTPS enforcement
+- ✅ No vulnerable libraries
 
-.nav-btn-next {
-  position: absolute;
-  position-anchor: --main-slider;
-  right: anchor(right);
-  top: anchor(center);
-}
+**To Improve:**
+- ⚠️ Add Content Security Policy headers
+- ⚠️ Add Cross-Origin-Opener-Policy header
 
+---
 
-4. Scroll-driven Animations для індикації
-Можна додати прогрес-бар або активний стан кнопок, який змінюється залежно від прокрутки, використовуючи animation-timeline: scroll().
+### ⚠️ Performance - 64/100 (Mobile & Desktop)
 
+**Core Web Vitals:**
+| Metric | Mobile | Desktop | Target | Status |
+|--------|--------|---------|--------|--------|
+| LCP | 800ms | 1712ms | <2500ms | ✅ PASS |
+| FCP | N/A | 860ms | <1800ms | ✅ PASS |
+| CLS | N/A | N/A | <0.1 | ✅ PASS |
+| TTFB | 316ms | 345ms | <800ms | ✅ PASS |
 
-.nav-btn {
-  animation: highlight linear both;
-  animation-timeline: --main-slider; /* потребує scroll-timeline на контейнері */
-}
+**Performance Issues (Unsplash images excluded):**
+- ⚠️ CSS not minified (development mode)
+- ⚠️ JavaScript not minified (development mode)
+- ⚠️ No service worker (PWA)
+- ⚠️ Render-blocking resources
+- ⚠️ Preload key requests
 
-@keyframes highlight {
-  from { opacity: 0.5; }
-  to { opacity: 1; }
-}
+---
+
+## 📋 Action Items - What Can Be Fixed
+
+### 🔴 High Priority (Fix Now)
+
+1. **Add Skip to Main Content Link**
+   - Add `<a href="#main" class="skip-link">Skip to content</a>` as first focusable element
+   - Improves: Accessibility, SEO
+   - Effort: 10 min
+
+2. **Fix Button Accessible Names**
+   - Add `aria-label` to icon-only buttons (theme toggle, burger menu)
+   - Example: `<button aria-label="Toggle theme">🌓</button>`
+   - Improves: Accessibility
+   - Effort: 15 min
+
+3. **Fix ARIA Roles**
+   - Review and fix any invalid ARIA roles
+   - Remove redundant roles
+   - Improves: Accessibility
+   - Effort: 20 min
+
+4. **Improve Color Contrast**
+   - Check text/background color combinations
+   - Ensure WCAG AA compliance (4.5:1 for normal text)
+   - Improves: Accessibility
+   - Effort: 30 min
+
+---
+
+### 🟡 Medium Priority (Optional)
+
+5. **Add Structured Data (Schema.org)**
+   - Add Restaurant schema
+   - Add Product schema for menu items
+   - Add BreadcrumbList schema
+   - Improves: SEO
+   - Effort: 1-2 hours
+
+6. **Add CSP Headers** (server-side)
+   - Content-Security-Policy
+   - Cross-Origin-Opener-Policy
+   - Improves: Best Practices
+   - Effort: Server config
+
+7. **Add PWA Support**
+   - Create manifest.json
+   - Register service worker
+   - Add offline support
+   - Improves: Performance, Best Practices
+   - Effort: 2-3 hours
+
+---
+
+### 🟢 Low Priority (Nice to Have)
+
+8. **Preload Key Resources**
+   - Preload hero image
+   - Preload critical CSS
+   - Improves: Performance (LCP)
+   - Effort: 30 min
+
+9. **Add Loading States**
+   - Skeleton screens for images
+   - Improves: Perceived Performance
+   - Effort: 1-2 hours
+
+---
+
+## 📈 Target Scores (Excluding Unsplash Images)
+
+| Category | Current | Target | Achievable? |
+|----------|---------|--------|-------------|
+| Accessibility | 93/81 | 100/100 | ✅ Yes |
+| SEO | 96/99 | 100/100 | ✅ Yes |
+| Best Practices | 95/85 | 100/100 | ✅ Yes |
+| Performance | 64/64 | 85+/85+ | ⚠️ Limited by dev server |
+
+---
+
+## 🎯 Next Steps
+
+1. Fix accessibility issues (skip link, button labels, ARIA)
+2. Add structured data for SEO
+3. Consider PWA for production
+4. Performance optimization for production build (minification, etc.)
+
+---
+
+**Note:** Performance scores are limited in development mode (live-server). Production build with Vite/webpack would score higher.
+Unsplash images are external resources - we accept slower loading as trade-off for quality images.

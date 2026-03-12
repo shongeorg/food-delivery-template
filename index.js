@@ -46,12 +46,24 @@ document.addEventListener("keydown", (e) => {
 document.addEventListener("click", (e) => {
   if (burgerMenu?.classList.contains("burger-menu--open")) {
     const isClickInsideMenu = burgerMenu.contains(e.target);
-    const isClickOnBurgerBtn = Array.from(btnToggleBurger || []).some(btn => btn.contains(e.target));
-    
+    const isClickOnBurgerBtn = Array.from(btnToggleBurger || []).some((btn) =>
+      btn.contains(e.target),
+    );
+
     if (!isClickInsideMenu && !isClickOnBurgerBtn) {
       burgerMenu.classList.remove("burger-menu--open");
     }
   }
 });
 
+// Apply saved/system theme
 applyTheme();
+
+// Register service worker for PWA
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/service-worker.js").catch(() => {
+      // Ignore registration errors in development
+    });
+  });
+}

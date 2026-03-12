@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Login page for the Food Delivery template."
+    />
+    <meta name="theme-color" content="#ff4b2b" />
     <title>site template: Home</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="stylesheet" href="/style/index.css" />
     <script>
       (function () {
@@ -17,6 +23,7 @@
   </head>
 
   <body>
+    <a href="#main" class="skip-link">Skip to main content</a>
     <header class="header">
       <nav class="nav container">
         <ul class="nav-list">
@@ -41,20 +48,43 @@
             <a href="/login" class="nav-link"> login </a>
           </li>
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+            <a
+              href="#"
+              class="nav-link btn btn--theme-toggle"
+              aria-label="Toggle theme"
+              >🐱‍👤</a
+            >
           </li>
         </ul>
 
         <ul class="nav-list nav-list--burger">
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🐱‍👤</a>
+            <a
+              href="#"
+              class="nav-link btn btn--theme-toggle"
+              aria-label="Toggle theme"
+              >🐱‍👤</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#" class="nav-link btn--burger">🎂</a>
+            <a
+              href="#"
+              class="nav-link btn--burger"
+              aria-label="Open menu"
+              >🎂</a
+            >
           </li>
         </ul>
 
         <ul class="nav-list nav-list--burger burger-menu">
+          <li class="nav-item nav-item--burger-close">
+            <a
+              href="#"
+              class="nav-link btn--burger-close"
+              aria-label="Close menu"
+              >✕</a
+            >
+          </li>
           <li class="nav-item">
             <a href="/" class="nav-link"> home </a>
           </li>
@@ -64,13 +94,10 @@
           <li class="nav-item nav-item--active">
             <a href="/login" class="nav-link"> login </a>
           </li>
-          <li class="nav-item">
-            <a href="#" class="nav-link btn--burger">🎂</a>
-          </li>
         </ul>
       </nav>
     </header>
-    <main>
+    <main id="main">
       <h1>Login Page</h1>
     </main>
     <footer class="footer">

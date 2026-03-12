@@ -3,7 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Особистий кабінет Food Delivery: увійдіть або зареєструйтесь, щоб відстежувати замовлення."
+    />
+    <meta name="theme-color" content="#ff4b2b" />
     <title>Особистий кабінет - Food Delivery</title>
+    <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="stylesheet" href="/style/index.css" />
     <script>
       (function () {
@@ -17,6 +23,7 @@
   </head>
 
   <body>
+    <a href="#main" class="skip-link">Перейти до основного контенту</a>
     <header class="header">
       <nav class="nav container">
         <ul class="nav-list">
@@ -51,16 +58,31 @@
             </a>
           </li>
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
+            <a
+              href="#"
+              class="nav-link btn btn--theme-toggle"
+              aria-label="Перемкнути тему"
+              >🌓</a
+            >
           </li>
         </ul>
 
         <ul class="nav-list nav-list--burger">
           <li class="nav-item btn-open">
-            <a href="#" class="nav-link btn btn--theme-toggle">🌓</a>
+            <a
+              href="#"
+              class="nav-link btn btn--theme-toggle"
+              aria-label="Перемкнути тему"
+              >🌓</a
+            >
           </li>
           <li class="nav-item">
-            <a href="#" class="nav-link btn--burger">☰</a>
+            <a
+              href="#"
+              class="nav-link btn--burger"
+              aria-label="Відкрити меню"
+              >☰</a
+            >
           </li>
         </ul>
 
@@ -87,7 +109,7 @@
       </nav>
     </header>
 
-    <main>
+    <main id="main">
       <section class="section container">
         <div class="account-layout">
 

@@ -93,6 +93,16 @@
     border-radius: var(--space-8);
   }
 
+  .nav .nav-list .nav-item .btn--burger {
+    --_color-link: var(--text-primary);
+    background-color: rgba(0, 0, 0, 0.04);
+  }
+
+  [data-theme="dark"] .nav .nav-list .nav-item .btn--burger {
+    --_color-link: var(--white);
+    background-color: rgba(255, 255, 255, 0.1);
+  }
+
   .nav .nav-list .nav-item .nav-link:hover {
     color: var(--warning);
     background-color: light-dark(

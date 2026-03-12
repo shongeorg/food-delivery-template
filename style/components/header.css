@@ -1,4 +1,30 @@
 @layer header {
+  /* Skip Link for Accessibility */
+  .skip-link {
+    --_bg-skip: var(--primary);
+    --_color-skip: var(--white);
+    --_padding-skip: var(--space-12) var(--space-16);
+    --_font-size-skip: var(--space-14);
+    --_z-index-skip: 1000;
+
+    position: absolute;
+    top: calc(-100% - var(--space-8));
+    left: var(--space-16);
+    background-color: var(--_bg-skip);
+    color: var(--_color-skip);
+    padding: var(--_padding-skip);
+    font-size: var(--_font-size-skip);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--space-8);
+    z-index: var(--_z-index-skip);
+    transition: top 0.3s ease;
+  }
+
+  .skip-link:focus {
+    top: var(--space-16);
+  }
+
   .header {
     --_padding-header: var(--space-15);
     --_animationStartsAfter: var(--space-50);
