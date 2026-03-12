@@ -72,7 +72,7 @@
 }
 
 .product-card .product-badge {
-  --_bg-badge: var(--secondary);
+  --_bg-badge: attr(data-color type(<color>), var(--secondary));
   --_color-badge: var(--text-primary);
   --_padding-badge: var(--space-6) var(--space-10);
   --_font-size-badge: var(--space-12);

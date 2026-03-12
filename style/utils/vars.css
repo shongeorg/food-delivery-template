@@ -82,7 +82,34 @@
   --space-150: 9.375rem;
   --space-120: 7.5rem;
   --space-100: 6.25rem;
+}
 
+/* @property реєстрації для data атрибутів */
+@property --_bg-badge {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: var(--secondary);
+}
+
+@property --_mt-val {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --_mb-val {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+@property --_gap-val {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+:root {
   /* Restaurant Brand Colors */
   --primary: #ff6b35;
   --primary-light: #ff8c5a;

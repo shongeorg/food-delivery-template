@@ -1,0 +1,28 @@
+@property --bg-color {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: transparent;
+}
+
+@property --margin-top-val {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+.card {
+  --bg-color: attr(data-color type(<color>), white);
+  --margin-top-val: attr(data-margin-top type(<number>), 0);
+
+  border: 1px solid;
+  background-color: var(--bg-color);
+  margin-top: calc(var(--margin-top-val) * 1rem / 16);
+  transition:
+    background-color 0.3s ease,
+    margin-top 0.3s ease;
+}
+
+.card:hover {
+  --bg-color: yellow;
+  --margin-top-val: 10;
+}
