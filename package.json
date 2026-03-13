@@ -8,10 +8,25 @@
     "test:ui": "playwright test --ui",
     "test:report": "playwright show-report"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "keywords": [
+    "vanilla-js",
+    "css-template",
+    "dark-mode",
+    "responsive",
+    "pwa",
+    "website-template"
+  ],
+  "author": "shongeorg",
+  "license": "MIT",
+  "description": "A modern vanilla JavaScript/CSS website template with dark/light theme support and PWA capabilities",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shongeorg/base-template.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shongeorg/base-template/issues"
+  },
+  "homepage": "https://github.com/shongeorg/base-template#readme",
   "devDependencies": {
     "live-server": "^1.2.2",
     "@playwright/test": "^1.58.2",
